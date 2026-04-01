@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #postCont{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap:30px;
+           
+
+        }
+        .postCard{
+            padding: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <button onclick="loadData()">click me</button>
+    <button onclick="loadPost()">load post</button>
+    <!-- <ul id="postCont"></ul> -->
+
+    <div id="postCont">
+
+    </div>
+   <!-- <script src="./fetchJson.js"></script> -->
+   <!-- <script src="./posts.js"></script> -->
+    <script src="./stylePost.js"></script>
+</body>
+</html>
